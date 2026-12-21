@@ -3,7 +3,7 @@
 
 package:
   name: r-xptr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3b098fd2ed691e0fab77b15468405d47f71f9077aa76956a0c09f6437bd94cb8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
